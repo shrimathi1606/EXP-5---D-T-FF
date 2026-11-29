@@ -47,7 +47,6 @@ module tff (
             Q <= Q;
     end
 endmodule
-
 ## Testbench Program
 
 // gedit tb5.v
