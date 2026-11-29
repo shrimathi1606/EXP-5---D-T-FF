@@ -47,6 +47,7 @@ module tff (
             Q <= Q;
     end
 endmodule
+
 ## Testbench Program
 
 // gedit tb5.v
@@ -102,6 +103,7 @@ module tb5;
         #20 $finish;
     end
 endmodule
+
 
 
 ## Truth Table
